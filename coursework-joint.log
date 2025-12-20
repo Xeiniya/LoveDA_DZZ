@@ -1,0 +1,191 @@
+9.0s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+9.0s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+9.0s 3 0.00s - to python to disable frozen modules.
+9.0s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+9.6s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+9.6s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+9.6s 7 0.00s - to python to disable frozen modules.
+9.6s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+16.8s 9 /kaggle/working/loveda_seg
+20.5s 10 код актуальной версии
+21.8s 11 Train -> /kaggle/input/datasets/mohammedjaveed/loveda-dataset/Train/Train
+22.7s 12 Val -> /kaggle/input/datasets/mohammedjaveed/loveda-dataset/Val/Val
+22.9s 13 ok test_tile_positions
+22.9s 14 ok test_weight_window
+22.9s 15 ok test_remap
+22.9s 16 ok test_enet_weights_reproduce_table_3_1
+22.9s 17 ok test_confusion_and_scores
+22.9s 18 ok test_absent_class_is_nan
+23.4s 19 ok test_boundary_band
+23.5s 20 ok test_bootstrap
+32.7s 21 {'Train/Urban': 1156, 'Train/Urban_images': 1156, 'Train/Rural': 1366, 'Train/Rural_images': 1366, 'Val/Urban': 677, 'Val/Urban_images': 677, 'Val/Rural': 992, 'Val/Rural_images': 992, 'Test/Urban': 0, 'Test/Urban_images': 0, 'Test/Rural': 0, 'Test/Rural_images': 0}
+199.7s 22 Класс,"Train/Urban, %","Val/Urban, %",Отношение Val/Train,Вес w_c
+199.7s 23 Фон,48.45,25.96,0.54,0.21
+199.7s 24 Здания,21.20,12.48,0.59,0.41
+199.7s 25 Дороги,9.28,7.76,0.84,0.79
+199.7s 26 Вода,3.73,11.81,3.17,1.52
+199.7s 27 Открытый грунт,7.57,5.45,0.72,0.93
+199.7s 28 Лес,7.92,10.87,1.37,0.90
+199.7s 29 С/х угодья,1.86,25.67,13.84,2.24
+199.7s 30 
+432.8s 31 Класс,"Train/Urban, %","Train/Rural, %","Val/Urban, %","Val/Rural, %",Вес w_c (Urban + Rural)
+432.8s 32 Фон,48.45,25.28,25.96,42.87,0.35
+432.8s 33 Здания,21.20,2.65,12.48,3.68,0.90
+432.8s 34 Дороги,9.28,1.94,7.76,2.61,1.58
+432.8s 35 Вода,3.73,8.60,11.81,11.64,1.37
+432.8s 36 Открытый грунт,7.57,3.27,5.45,3.64,1.59
+432.8s 37 Лес,7.92,22.84,10.87,5.03,0.67
+432.8s 38 С/х угодья,1.86,35.41,25.67,30.52,0.55
+432.8s 39 
+439.1s 40 {'train': 1040, 'val': 116, 'test': 677}
+465.0s 41 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+465.0s 42 config.json:   0%|                                    | 0.00/156 [00:00<?, ?B/s]config.json: 100%|██████████████████████████████| 156/156 [00:00<00:00, 558kB/s]
+465.2s 43 
+466.4s 44 model.safetensors: reconstructing file:   0%|      |  0.00B / 87.3MB            [Amodel.safetensors: downloading bytes:                       |  0.00B            model.safetensors: downloading bytes: ███▊                  | 15.0MB            model.safetensors: downloading bytes: ████████▉             | 35.7MB, 1.49MB/s  model.safetensors: downloading bytes: ███████████████▏      | 60.1MB, 4.54MB/s  model.safetensors: downloading bytes: ███████████████████▍  | 77.1MB, 5.82MB/s
+466.4s 45 model.safetensors: reconstructing file: 100%|██████| 87.3MB / 87.3MB            [Amodel.safetensors: downloading bytes: ██████████████████████| 80.6MB, 7.69MB/s  model.safetensors: downloading bytes: ██████████████████████| 80.6MB, 7.69MB/s
+466.4s 46 model.safetensors: reconstructing file: 100%|██████| 87.3MB / 87.3MB, 8.48MB/s
+467.1s 47 обучаемых параметров: 24.4 млн
+649.3s 48 [01] lr=3.00e-04 train=0.9978 val=0.7650 mIoU=0.3941 (182 c)
+807.8s 49 [02] lr=2.98e-04 train=0.8335 val=0.7388 mIoU=0.3704 (158 c)
+966.1s 50 [03] lr=2.93e-04 train=0.7873 val=0.6770 mIoU=0.4201 (158 c)
+1123.7s 51 [04] lr=2.84e-04 train=0.7443 val=0.6516 mIoU=0.4421 (157 c)
+1281.8s 52 [05] lr=2.71e-04 train=0.7057 val=0.6108 mIoU=0.4461 (158 c)
+1440.1s 53 [06] lr=2.56e-04 train=0.6791 val=0.6050 mIoU=0.4650 (158 c)
+1598.0s 54 [07] lr=2.38e-04 train=0.6701 val=0.5619 mIoU=0.5019 (158 c)
+1756.6s 55 [08] lr=2.18e-04 train=0.6419 val=0.5866 mIoU=0.4691 (158 c)
+1915.2s 56 [09] lr=1.96e-04 train=0.6131 val=0.5964 mIoU=0.4759 (158 c)
+2073.7s 57 [10] lr=1.73e-04 train=0.6026 val=0.5263 mIoU=0.5260 (158 c)
+2232.7s 58 [11] lr=1.50e-04 train=0.5775 val=0.5456 mIoU=0.5331 (159 c)
+2391.4s 59 [12] lr=1.27e-04 train=0.5577 val=0.5147 mIoU=0.5432 (158 c)
+2550.5s 60 [13] lr=1.04e-04 train=0.5389 val=0.5110 mIoU=0.5407 (159 c)
+2709.4s 61 [14] lr=8.19e-05 train=0.5231 val=0.5040 mIoU=0.5432 (159 c)
+2867.8s 62 [15] lr=6.18e-05 train=0.5083 val=0.5075 mIoU=0.5360 (158 c)
+3026.8s 63 [16] lr=4.39e-05 train=0.4975 val=0.4903 mIoU=0.5562 (158 c)
+3184.3s 64 [17] lr=2.86e-05 train=0.4871 val=0.4831 mIoU=0.5604 (158 c)
+3341.7s 65 [18] lr=1.63e-05 train=0.4772 val=0.4821 mIoU=0.5625 (157 c)
+3499.7s 66 [19] lr=7.34e-06 train=0.4708 val=0.4814 mIoU=0.5637 (158 c)
+3657.6s 67 [20] lr=1.85e-06 train=0.4756 val=0.4804 mIoU=0.5672 (158 c)
+3664.6s 68 {'train': 2269, 'val': 253, 'test': 677}
+3695.7s 69 обучаемых параметров: 24.4 млн
+4057.3s 70 [01] lr=3.00e-04 train=0.8721 val=0.6180 mIoU=0.5002 (361 c)
+4400.8s 71 [02] lr=2.98e-04 train=0.7331 val=0.6201 mIoU=0.5339 (343 c)
+4744.6s 72 [03] lr=2.93e-04 train=0.6692 val=0.5479 mIoU=0.5467 (344 c)
+5087.3s 73 [04] lr=2.84e-04 train=0.6331 val=0.5696 mIoU=0.5307 (343 c)
+5431.4s 74 [05] lr=2.71e-04 train=0.6049 val=0.5389 mIoU=0.5663 (344 c)
+5775.0s 75 [06] lr=2.56e-04 train=0.5724 val=0.4989 mIoU=0.5724 (343 c)
+6117.8s 76 [07] lr=2.38e-04 train=0.5560 val=0.5403 mIoU=0.5708 (343 c)
+6460.2s 77 [08] lr=2.18e-04 train=0.5431 val=0.4857 mIoU=0.5848 (342 c)
+6801.8s 78 [09] lr=1.96e-04 train=0.5218 val=0.4828 mIoU=0.5857 (341 c)
+7143.8s 79 [10] lr=1.73e-04 train=0.5098 val=0.4640 mIoU=0.5931 (342 c)
+7486.2s 80 [11] lr=1.50e-04 train=0.4967 val=0.4578 mIoU=0.6004 (342 c)
+7828.3s 81 [12] lr=1.27e-04 train=0.4808 val=0.4536 mIoU=0.6063 (342 c)
+8171.4s 82 [13] lr=1.04e-04 train=0.4682 val=0.4421 mIoU=0.6182 (343 c)
+8514.0s 83 [14] lr=8.19e-05 train=0.4616 val=0.4410 mIoU=0.6125 (342 c)
+8857.0s 84 [15] lr=6.18e-05 train=0.4443 val=0.4347 mIoU=0.6324 (343 c)
+9200.1s 85 [16] lr=4.39e-05 train=0.4376 val=0.4235 mIoU=0.6216 (343 c)
+9542.8s 86 [17] lr=2.86e-05 train=0.4263 val=0.4261 mIoU=0.6337 (342 c)
+9885.7s 87 [18] lr=1.63e-05 train=0.4223 val=0.4202 mIoU=0.6346 (343 c)
+10226.1s 88 [19] lr=7.34e-06 train=0.4205 val=0.4199 mIoU=0.6286 (340 c)
+10568.7s 89 [20] lr=1.85e-06 train=0.4157 val=0.4201 mIoU=0.6330 (342 c)
+10603.2s 90 50/677
+10626.4s 91 100/677
+10647.9s 92 150/677
+10668.4s 93 200/677
+10689.2s 94 250/677
+10709.7s 95 300/677
+10731.3s 96 350/677
+10758.8s 97 400/677
+10782.3s 98 450/677
+10802.5s 99 500/677
+10822.9s 100 550/677
+10842.8s 101 600/677
+10863.5s 102 650/677
+10884.3s 103 mIoU=0.4987 [0.4878; 0.5095]  mF1=0.6557  OA=0.6301
+10912.4s 104 50/992
+10932.4s 105 100/992
+10952.5s 106 150/992
+10971.9s 107 200/992
+10991.4s 108 250/992
+11011.5s 109 300/992
+11030.8s 110 350/992
+11049.9s 111 400/992
+11070.0s 112 450/992
+11089.3s 113 500/992
+11109.5s 114 550/992
+11128.8s 115 600/992
+11148.5s 116 650/992
+11167.8s 117 700/992
+11186.9s 118 750/992
+11206.3s 119 800/992
+11226.0s 120 850/992
+11245.7s 121 900/992
+11265.0s 122 950/992
+11291.0s 123 mIoU=0.3547 [0.3421; 0.3673]  mF1=0.5036  OA=0.6177
+11310.8s 124 50/677
+11323.5s 125 100/677
+11335.9s 126 150/677
+11348.4s 127 200/677
+11360.6s 128 250/677
+11372.9s 129 300/677
+11385.2s 130 350/677
+11397.6s 131 400/677
+11410.0s 132 450/677
+11422.6s 133 500/677
+11435.1s 134 550/677
+11447.7s 135 600/677
+11460.3s 136 650/677
+11476.1s 137 mIoU=0.5587 [0.5478; 0.5688]  mF1=0.7115  OA=0.6949
+11495.4s 138 50/992
+11507.3s 139 100/992
+11519.4s 140 150/992
+11531.5s 141 200/992
+11543.5s 142 250/992
+11555.3s 143 300/992
+11567.2s 144 350/992
+11579.1s 145 400/992
+11591.1s 146 450/992
+11603.2s 147 500/992
+11615.2s 148 550/992
+11627.0s 149 600/992
+11639.1s 150 650/992
+11651.0s 151 700/992
+11663.2s 152 750/992
+11675.2s 153 800/992
+11687.1s 154 850/992
+11699.1s 155 900/992
+11711.1s 156 950/992
+11729.7s 157 mIoU=0.3957 [0.3832; 0.4084]  mF1=0.5268  OA=0.6237
+11731.1s 158 === Val/Urban ===
+11731.6s 159 runs/unet_joint_s42: mIoU=0.5587, 95% ДИ [0.5478; 0.5688], снимков 677
+11732.0s 160 Δ mIoU (A − B) = +6.00 п. п., 95% ДИ [+5.29; +6.73], p = 0.000
+11732.5s 161 runs/unet_urban_s42: mIoU=0.4987, 95% ДИ [0.4878; 0.5095], снимков 677
+11732.7s 162 === Val/Rural ===
+11733.1s 163 runs/unet_joint_s42: mIoU=0.3957, 95% ДИ [0.3832; 0.4084], снимков 992
+11733.7s 164 Δ mIoU (A − B) = +4.10 п. п., 95% ДИ [+3.23; +5.01], p = 0.000
+11734.3s 165 runs/unet_urban_s42: mIoU=0.3547, 95% ДИ [0.3421; 0.3673], снимков 992
+11734.4s 166 запуск / домен               mIoU   mF1    OA
+11734.4s 167 unet_urban_s42 / Urban       0.499  0.656  0.630
+11734.4s 168 unet_urban_s42 / Rural       0.355  0.504  0.618
+11734.4s 169 unet_joint_s42 / Urban       0.559  0.712  0.695
+11734.4s 170 unet_joint_s42 / Rural       0.396  0.527  0.624
+11734.4s 171 
+11734.4s 172 класс             unet_urban_s42 / Urban  unet_urban_s42 / Rural  unet_joint_s42 / Urban  unet_joint_s42 / Rural
+11734.4s 173 Фон                                0.386                   0.532                   0.407                   0.500
+11734.4s 174 Здания                             0.610                   0.432                   0.640                   0.577
+11734.4s 175 Дороги                             0.634                   0.352                   0.626                   0.413
+11734.4s 176 Вода                               0.695                   0.463                   0.717                   0.645
+11734.4s 177 Открытый грунт                     0.409                   0.153                   0.459                   0.121
+11734.4s 178 Лес                                0.378                   0.107                   0.530                   0.024
+11734.4s 179 С/х угодья                         0.379                   0.444                   0.531                   0.489
+11734.4s 180 unet_urban_s42 лучшая эпоха 20 val mIoU 0.5672 мин 53
+11734.4s 181 unet_joint_s42 лучшая эпоха 18 val mIoU 0.6346 мин 114
+11734.6s 182 210M	runs
+11734.6s 183 16K	results
+11737.3s 184 /usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+11737.3s 185 cells[i][c] = re.sub('\\\\\|', '|', cell)
+11737.5s 186 /usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+11737.5s 187 text = re.sub(r'_', '\_', text) # Escape underscores in display text
+11738.3s 188 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+11738.4s 189 [NbConvertApp] Writing 19944 bytes to __notebook__.ipynb
+11741.0s 190 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+11741.5s 191 [NbConvertApp] Writing 301333 bytes to __results__.html
