@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Environments and local settings
+.venv/
+venv/
+.env
+
+# Dataset and generated experiment artifacts
+data/
+DATA/
+runs/
+*.pt
+*.pth
+*.log
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
