@@ -95,7 +95,7 @@ python train.py --add-rural --name unet_joint --seed 42
 python evaluate.py --run runs/unet_joint_s42 --overlap 256
 python evaluate.py --run runs/unet_joint_s42 --pairs Val/Rural --data-root /path/to/LoveDA --overlap 256
 python bootstrap_ci.py runs/unet_joint_s42 runs/unet_urban_s42 --tag ValRural
-python compare.py runs/unet_joint_s42 runs/unet_urban_s42
+python compare.py --runs runs --tag test --out results
 ```
 
 Основные параметры доступны через аргументы CLI; значения по умолчанию приведены в `config.json`. Каталог с результатами задаётся параметром `--out-dir`.
@@ -123,3 +123,4 @@ streamlit run app_streamlit.py
 ### Примечание по исследовательскому протоколу
 
 Описание отдельных экспериментальных режимов и настройки в коде могут отличаться от ранних версий курсовой работы. В отчёте следует указывать параметры фактически выполненного запуска и использовать результаты, сохранённые именно для него.
+
